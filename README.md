@@ -1,2 +1,4 @@
-# Synergy Architects website, draft 3 (14/12/26)
-JWA layout, Synergy logo colours, 3D placeholder. Upload the folder to GitHub Pages or open index.html.
+# Synergy Architects website
+
+Single-page site (index.html). Fonts, Three.js and stock photos load from the web.
+Updated 21/12/26.
